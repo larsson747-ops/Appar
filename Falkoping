@@ -1,0 +1,7 @@
+cd /tmp/cc-agent/58238762/project
+git init
+git add .
+git commit -m "Initial commit - Falköping Weather App"
+git branch -M main
+git remote add origin https://github.com/DITT-USERNAME/DITT-REPO-NAMN.git
+git push -u origin main
